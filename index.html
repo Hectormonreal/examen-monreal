@@ -258,14 +258,12 @@
     let cabeceraMenu = document.getElementById("cabeceraMenu");
     fraseDia.addEventListener("input", function() {
     let frase = fraseDia.value;
-    // Mostramos la frase en la cabecera
     cabeceraMenu.textContent = "Frase del día: " + frase;
 });
-    //Cuando el usuario seleccione un día, usando el evento change, el día deberá mostrarse junto a la frase del día en la barra superior.
     let selectorDia = document.querySelector("#selectorDia");
     selectorDia.addEventListener("change", function() {
-        let diaSeleccionado = selectorDia.value; // Obtiene el valor seleccionado del selector
-        let cabeceraMenu = document.querySelector("#cabeceraMenu"); // Selecciona la cabecera donde se muestra el día
+        let diaSeleccionado = selectorDia.value;
+        let cabeceraMenu = document.querySelector("#cabeceraMenu");
         cabeceraMenu.textContent = `Día seleccionado: ${diaSeleccionado} | Frase del día: ${fraseDia.value}`;
     });
 let contenedorCarta = document.querySelector("#contenedorCarta");
@@ -302,7 +300,6 @@ function mostrarCarta() {
 }
     contenedorCarta.innerHTML = html;
 }
-
 </script>
 </body>
 </html>
